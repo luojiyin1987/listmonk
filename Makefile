@@ -103,7 +103,7 @@ test:
 .PHONY: dist
 dist: $(STUFFBIN) build build-frontend pack-bin
 
-# pack-releases runns stuffbin packing on the given binary. This is used
+# pack-releases runs stuffbin packing on the given binary. This is used
 # in the .goreleaser post-build hook.
 .PHONY: pack-bin
 pack-bin: build-frontend $(BIN) $(STUFFBIN)

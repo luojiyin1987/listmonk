@@ -221,7 +221,7 @@ func (o *Auth) GetOIDCAuthURL(state, nonce string) string {
 	return cfg.AuthCodeURL(state, oidc.Nonce(nonce))
 }
 
-// ExchangeOIDCToken takes an OIDC authorization code (recieved via redirect from the OIDC provider),
+// ExchangeOIDCToken takes an OIDC authorization code (received via redirect from the OIDC provider),
 // validates it, and returns an OIDC token for subsequent auth.
 func (o *Auth) ExchangeOIDCToken(code, nonce string) (string, OIDCclaim, error) {
 	cfg, err := o.getOAuthConfig()
@@ -291,7 +291,7 @@ func (o *Auth) Middleware(next echo.HandlerFunc) echo.HandlerFunc {
 		// If cookie is set, ignore BasicAuth. This is to preserve backwards compatibility
 		// in v3 -> v4 upgrade where the user browser sessions would still have old
 		// BasicAuth credentials, which no longer work in the new system which expects
-		// session cookies instead, which causes a redirect loop despite loggin in and session
+		// session cookies instead, which causes a redirect loop despite logging in and session
 		// cookies being set.
 		//
 		// TODO: This should be removed in a future version.

@@ -363,7 +363,7 @@ func (a *App) renderLoginPage(c echo.Context, loginErr error) error {
 		NextURI:          next,
 	}
 
-	// If there was an error in the previous state (POST reqest), set it to render in the template.
+	// If there was an error in the previous state (POST request), set it to render in the template.
 	if loginErr != nil {
 		if e, ok := loginErr.(*echo.HTTPError); ok {
 			out.Error = e.Message.(string)
@@ -404,7 +404,7 @@ func (a *App) renderLoginSetupPage(c echo.Context, loginErr error) error {
 		NextURI:         next,
 	}
 
-	// If there was an error in the previous state (POST reqest), set it to render in the template.
+	// If there was an error in the previous state (POST request), set it to render in the template.
 	if loginErr != nil {
 		if e, ok := loginErr.(*echo.HTTPError); ok {
 			out.Error = e.Message.(string)

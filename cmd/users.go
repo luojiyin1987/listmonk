@@ -224,7 +224,7 @@ func (a *App) DeleteUsers(c echo.Context) error {
 	return c.JSON(http.StatusOK, okResp{true})
 }
 
-// GetUserProfile fetches the uesr profile for the currently logged in user.
+// GetUserProfile fetches the user profile for the currently logged in user.
 func (a *App) GetUserProfile(c echo.Context) error {
 	// Get the authenticated user.
 	user := auth.GetUser(c)

@@ -314,7 +314,7 @@ func (a *App) SubscriptionPrefs(c echo.Context) error {
 		reqUUIDs[u] = struct{}{}
 	}
 
-	// Get subscription from teh DB.
+	// Get subscription from the DB.
 	subs, err := a.core.GetSubscriptions(0, subUUID, false)
 	if err != nil {
 		return echo.NewHTTPError(http.StatusBadRequest, a.i18n.T("public.errorFetchingLists"))

@@ -1127,7 +1127,7 @@ func initAuth(co *core.Core, db *sql.DB, ko *koanf.Koanf) (bool, *auth.Auth) {
 		}
 	}
 
-	// Setup the sessio manager callbacks for getting and setting cookies.
+	// Setup the session manager callbacks for getting and setting cookies.
 	cb := &auth.Callbacks{
 		GetCookie: func(name string, r any) (*http.Cookie, error) {
 			c := r.(echo.Context)
@@ -1145,7 +1145,7 @@ func initAuth(co *core.Core, db *sql.DB, ko *koanf.Koanf) (bool, *auth.Auth) {
 		},
 	}
 
-	// Initiaize the auth module.
+	// Initialize the auth module.
 	a, err := auth.New(auth.Config{OIDC: oidcCfg}, db, cb, lo)
 	if err != nil {
 		lo.Fatalf("error initializing auth: %v", err)

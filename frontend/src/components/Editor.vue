@@ -109,7 +109,7 @@ export default {
     templates: { type: Array, default: null },
 
     // value is provided by the parent component.
-    // Throught the editor, `this.self` (a mutable clone of `value`) is used,
+    // Through the editor, `this.self` (a mutable clone of `value`) is used,
     // instead of `this.value` directly.
     value: {
       type: Object,

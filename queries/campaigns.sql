@@ -172,7 +172,7 @@ SELECT EXISTS (
 );
 
 -- name: next-campaigns
--- Retreives campaigns that are running (or scheduled and the time's up) and need
+-- Retrieves campaigns that are running (or scheduled and the time's up) and need
 -- to be processed. It updates the to_send count and max_subscriber_id of the campaign,
 -- that is, the total number of subscribers to be processed across all lists of a campaign.
 -- Thus, it has a sideaffect.

@@ -128,7 +128,7 @@ describe('Users ', () => {
     cy.get('.modal button.is-primary').click();
     cy.wait(500);
 
-    // Fetch the campaigns API and verfiy the values that couldn't be verified on the table UI.
+    // Fetch the campaigns API and verify the values that couldn't be verified on the table UI.
     cy.request(`${apiUrl}/api/users/4`).should((response) => {
       const { data } = response.body;
 

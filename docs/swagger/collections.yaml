@@ -1,7 +1,7 @@
 openapi: 3.0.0
 
 servers:
-  - description: Listmonk Developement Server
+  - description: Listmonk Development Server
     url: http://localhost:9000/api
 
 info:
@@ -851,7 +851,7 @@ paths:
         - in: path
           name: id
           required: true
-          description: The id value of the bounce you want to retreive.
+          description: The id value of the bounce you want to retrieve.
           schema:
             type: integer
       tags:
@@ -1002,7 +1002,7 @@ paths:
         - in: path
           name: list_id
           required: true
-          description: The id value of the list you want to retreive.
+          description: The id value of the list you want to retrieve.
           schema:
             type: integer
 
@@ -1400,7 +1400,7 @@ paths:
             type: string
         - in: query
           name: id
-          description: campaign id/s to retrive view counts
+          description: campaign id/s to retrieve view counts
           required: true
           schema:
             type: string

@@ -67,7 +67,7 @@
               </span>
             </router-link>
           </p>
-          <p v-if="isSheduled(props.row)">
+          <p v-if="isScheduled(props.row)">
             <span class="is-size-7 has-text-grey scheduled">
               <b-icon icon="alarm" size="is-small" />
               <span v-if="!isDone(props.row) && !isRunning(props.row)">
@@ -327,7 +327,7 @@ export default Vue.extend({
     canResume(c) {
       return c.status === 'paused';
     },
-    isSheduled(c) {
+    isScheduled(c) {
       return c.status === 'scheduled' || c.sendAt !== null;
     },
     isDone(c) {

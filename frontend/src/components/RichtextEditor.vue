@@ -217,7 +217,7 @@ export default {
         file_picker_types: 'image',
         file_picker_callback: (callback) => {
           this.isMediaVisible = true;
-          this.imageCallack = callback;
+          this.imageCallback = callback;
         },
       };
 
@@ -346,7 +346,7 @@ export default {
     },
 
     onMediaSelect(media) {
-      this.imageCallack(media.url);
+      this.imageCallback(media.url);
     },
 
     beautifyHTML(str) {
