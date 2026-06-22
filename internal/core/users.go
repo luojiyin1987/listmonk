@@ -97,7 +97,7 @@ func (c *Core) UpdateUser(id int, u auth.User) (auth.User, error) {
 	return out, err
 }
 
-// UpdateUserProfile updates the basic fields of a given uesr (name, email, password).
+// UpdateUserProfile updates the basic fields of a given user (name, email, password).
 func (c *Core) UpdateUserProfile(id int, u auth.User) (auth.User, error) {
 	res, err := c.q.UpdateUserProfile.Exec(id, u.Name, u.Email, u.PasswordLogin, u.Password)
 	if err != nil {

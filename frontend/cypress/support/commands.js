@@ -33,7 +33,7 @@ Cypress.Commands.add('loginAndVisit', (url) => {
   const username = Cypress.env('LISTMONK_ADMIN_USER') || 'admin';
   const password = Cypress.env('LISTMONK_ADMIN_PASSWORD') || 'listmonk';
 
-  // Fill the username and passowrd and login.
+  // Fill the username and password and login.
   cy.get('input[name=username]').invoke('val', username);
   cy.get('input[name=password]').invoke('val', password);
 

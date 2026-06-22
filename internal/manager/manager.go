@@ -191,7 +191,7 @@ func New(cfg Config, store Store, i *i18n.I18n, l *log.Logger) *Manager {
 		msgQ:         make(chan models.Message, cfg.Concurrency*cfg.MessageRate*2),
 		slidingStart: time.Now(),
 	}
-	m.tplFuncs = m.makeGnericFuncMap()
+	m.tplFuncs = m.makeGenericFuncMap()
 
 	return m
 }
@@ -482,7 +482,7 @@ func (m *Manager) scanCampaigns(tick time.Duration) {
 	}
 }
 
-// worker is a blocking function that perpetually listents to events (message) on different
+// worker is a blocking function that perpetually listens to events (message) on different
 // queues and processes them.
 func (m *Manager) worker() {
 	// Counter to keep track of the message / sec rate limit.
@@ -653,9 +653,9 @@ func (m *Manager) sendNotif(c *models.Campaign, status, reason string) error {
 	return m.fnNotify(subject, data)
 }
 
-// makeGnericFuncMap returns a generic template func map with custom template
+// makeGenericFuncMap returns a generic template func map with custom template
 // functions and sprig template functions.
-func (m *Manager) makeGnericFuncMap() template.FuncMap {
+func (m *Manager) makeGenericFuncMap() template.FuncMap {
 	funcs := template.FuncMap{
 		"Date": func(layout string) string {
 			if layout == "" {
